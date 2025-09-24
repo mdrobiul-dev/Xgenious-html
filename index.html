@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xgenious </title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+<section class="bg-[#E2FFF6]/20">
+  <!-- Navbar -->
+  <div class="px-4 md:px-10 lg:px-28 flex flex-wrap justify-between items-center py-5 border-b border-[#ECEDEF]">
+    <!-- Logo -->
+    <div class="w-[120px] md:w-[157px] h-[30px]">
+      <a href="#">
+        <img src="/images/logo.png" class="w-full h-full object-contain" alt="Logo">
+      </a>
+    </div>
+
+    <!-- Nav links -->
+    <nav class="hidden md:block">
+      <ul class="flex gap-6 lg:gap-10 font-poppins font-normal text-sm md:text-base leading-6 cursor-pointer">
+        <li>
+          <div class="flex gap-1.5 items-center">
+            <a href="#">Home</a>
+            <span class="pt-[2px] text-gray-600">▼</span>
+          </div>
+        </li>
+        <li><a href="#">Jobs</a></li>
+        <li><a href="#">Talents</a></li>
+        <li><a href="#">Subscriptions</a></li>
+        <li>
+          <div class="flex gap-1.5 items-center">
+            <a href="#">Pages</a>
+            <span class="pt-[2px] text-gray-600">▼</span>
+          </div>
+        </li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Buttons -->
+    <div class="hidden md:flex gap-3">
+      <a class="font-poppins font-medium text-sm md:text-base text-[#242B36] px-4 py-2 border border-[#417D6E] rounded-full cursor-pointer">
+        Community
+      </a>
+      <a class="font-poppins font-medium text-sm md:text-base text-[#ECEDEF] px-4 py-2 bg-[#007456] rounded-full cursor-pointer">
+        Sign Up
+      </a>
+    </div>
+
+    <!-- Mobile menu button -->
+    <div class="md:hidden">
+      <button class="text-[#242B36] text-xl">☰</button>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="w-full max-w-[1486px] flex flex-col-reverse lg:flex-row mx-auto py-12 lg:py-24 px-4 lg:px-0">
+    <!-- Left Content -->
+    <div class="w-full lg:w-[60%] flex flex-col gap-6 lg:gap-8 lg:pl-16">
+      <div>
+        <h1 class="text-[#242B36] font-poppins font-medium text-3xl md:text-5xl lg:text-[64px] leading-tight lg:leading-[80px] pb-4 text-center lg:text-left">
+          Connecting Ideas <br class="hidden md:block"> with the Right Talent
+        </h1>
+        <p class="font-poppins font-normal text-sm md:text-base text-[#3B4759] text-center lg:text-left">
+          We make it easier for talents and businesses to connect and we make it absolutely less charges. 
+          Hire Talents or Get Hired from our platform and work independently
+        </p>
+      </div>
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+        <button class="px-6 py-3 bg-[#007456] rounded-lg font-poppins font-medium text-white text-sm md:text-base">
+          Find work
+        </button>
+        <button class="px-6 py-3 text-[#007456] border-2 border-[#007456] rounded-lg font-poppins font-medium text-sm md:text-base">
+          Find talent
+        </button>
+      </div>
+
+      <!-- Search Input -->
+      <div class="flex justify-center lg:justify-start">
+        <div class="relative w-full max-w-xl">
+          <button class="rounded-md absolute right-1 top-1 bg-orange-500 p-3 hover:bg-orange-600 transition-colors">
+            🔍
+          </button>
+          <input
+            type="text"
+            placeholder="Search by role, service, skill or keywords"
+            class="w-full rounded-md border border-gray-300 bg-white py-3 pl-5 pr-14 text-gray-700 placeholder-gray-400 focus:border-orange-500 focus:ring-1 focus:ring-orange-500 outline-none"
+          >
+        </div>
+      </div>
+
+      <!-- Category Buttons -->
+      <div class="grid grid-cols-2 sm:flex gap-3 sm:gap-4 justify-center lg:justify-start">
+        <div class="py-2 border-2 border-[#677181] rounded-sm px-3 flex justify-center items-center text-center">
+          <a href="#" class="font-poppins font-normal text-sm text-[#3B4759]">Design & Creative →</a>
+        </div>
+        <div class="py-2 border-2 border-[#677181] rounded-sm px-3 flex justify-center items-center text-center">
+          <a href="#" class="font-poppins font-normal text-sm text-[#3B4759]">Website Development →</a>
+        </div>
+        <div class="py-2 border-2 border-[#677181] rounded-sm px-3 flex justify-center items-center text-center">
+          <a href="#" class="font-poppins font-normal text-sm text-[#3B4759]">SEO →</a>
+        </div>
+        <div class="py-2 border-2 border-[#677181] rounded-sm px-3 flex justify-center items-center text-center">
+          <a href="#" class="font-poppins font-normal text-sm text-[#3B4759]">Design & Creative →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Image Section -->
+    <div class="w-full lg:w-[40%] flex justify-center items-center relative mb-10 lg:mb-0">
+      <div class="absolute px-4 py-3 bg-white flex rounded-xl gap-2 -left-4 md:-left-10 top-[30%] z-20 shadow-md">
+        <img src="/images/fi_2.png" class="h-6 w-6" alt="">
+        <div class="font-poppins font-medium text-sm md:text-lg text-[#242B36]">Complete Project</div>
+      </div>
+      <div class="absolute px-4 py-3 bg-white flex rounded-xl gap-2 -right-4 md:-right-10 bottom-[25%] z-20 shadow-md">
+        <img src="/images/fi_1.png" class="h-6 w-6" alt="">
+        <div class="font-poppins font-medium text-sm md:text-lg text-[#242B36]">Hired 41+ Talents</div>
+      </div>
+      <div class="absolute top-5 md:top-9">
+        <img src="/images/herobg.png" alt="">
+      </div>
+      <div class="z-10">
+        <img src="/images/hero.png" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+                               <!-- popolar categories section  -->
+<section class="py-[60px] md:py-[120px] w-full max-w-[1320px] mx-auto px-4">
+  <!-- Heading + Browse Link -->
+  <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-4">
+    <h2 class="font-poppins font-medium text-2xl md:text-4xl text-[#242B36] leading-tight md:leading-[44px]">
+      Popular Categories
+    </h2>
+    <div class="py-2 px-4 border-2 border-[#007456] rounded-lg w-full md:w-auto flex justify-center items-center">
+      <a href="#" class="pr-1.5 font-poppins font-medium text-sm md:text-base leading-6 text-[#007456]">
+        Browse all categories
+      </a>
+      <span class="inline text-sm md:text-base text-[#007456]">↗</span>
+    </div>
+  </div>
+
+  <!-- Category Cards -->
+  <div class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <!-- Card 1 -->
+    <div class="w-full p-6 shadow-[0_4px_25px_0_rgba(0,0,0,0.08)] bg-white rounded-lg">
+      <div>
+        <img src="./images/web.png" alt="Website Development" class="w-14 h-14">
+      </div>
+      <div class="py-3">
+        <h3 class="font-poppins font-medium text-lg text-[#242B36] leading-7">
+          Website Development
+        </h3>
+        <p class="font-poppins font-normal text-sm text-[#414E62] leading-5 py-2">
+          Customer experience and account management jobs.
+        </p>
+        <p class="font-poppins font-normal text-sm text-[#242B36] leading-5 pt-3">
+          6 Jobs
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="w-full p-6 shadow-[0_4px_25px_0_rgba(0,0,0,0.08)] bg-white rounded-lg">
+      <div>
+        <img src="./images/mob.png" alt="Mobile App Development" class="w-14 h-14">
+      </div>
+      <div class="py-3">
+        <h3 class="font-poppins font-medium text-lg text-[#242B36] leading-7">
+          Mobile App Development
+        </h3>
+        <p class="font-poppins font-normal text-sm text-[#414E62] leading-5 py-2">
+          Customer experience and account management jobs.
+        </p>
+        <p class="font-poppins font-normal text-sm text-[#242B36] leading-5 pt-3">
+          18 Jobs
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="w-full p-6 shadow-[0_4px_25px_0_rgba(0,0,0,0.08)] bg-white rounded-lg">
+      <div>
+        <img src="./images/digi.png" alt="Digital Marketing" class="w-14 h-14">
+      </div>
+      <div class="py-3">
+        <h3 class="font-poppins font-medium text-lg text-[#242B36] leading-7">
+          Digital Marketing
+        </h3>
+        <p class="font-poppins font-normal text-sm text-[#414E62] leading-5 py-2">
+          Customer experience and account management jobs.
+        </p>
+        <p class="font-poppins font-normal text-sm text-[#242B36] leading-5 pt-3">
+          22 Jobs
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="w-full p-6 shadow-[0_4px_25px_0_rgba(0,0,0,0.08)] bg-white rounded-lg">
+      <div>
+        <img src="./images/edi.png" alt="Video Editing" class="w-14 h-14">
+      </div>
+      <div class="py-3">
+        <h3 class="font-poppins font-medium text-lg text-[#242B36] leading-7">
+          Video Editing
+        </h3>
+        <p class="font-poppins font-normal text-sm text-[#414E62] leading-5 py-2">
+          Customer experience and account management jobs.
+        </p>
+        <p class="font-poppins font-normal text-sm text-[#242B36] leading-5 pt-3">
+          8 Jobs
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+                                      <!-- ✅ Popular Services Section -->
+<section class="bg-[#007456]/5 py-[120px]">
+  <div class="w-full max-w-[1320px] mx-auto px-4">
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between pb-10 gap-6">
+      <h3 class="font-poppins font-medium text-4xl text-[#242B36] leading-[44px]">
+        Popular Services
+      </h3>
+
+      <div class="flex flex-wrap gap-3">
+        <div class="px-4 py-2.5 bg-white border-2 rounded-lg border-[#417D6E]/20">
+          <a href="#" class="font-poppins font-medium text-base leading-6 text-[#007456]">
+            Design & Creative
+          </a>
+        </div>
+        <div class="px-4 py-2.5 border-2 rounded-lg border-[#417D6E]/20">
+          <a href="#" class="font-poppins font-medium text-base leading-6 text-[#242B36]">
+            Dev & IT
+          </a>
+        </div>
+        <div class="px-4 py-2.5 border-2 rounded-lg border-[#417D6E]/20">
+          <a href="#" class="font-poppins font-medium text-base leading-6 text-[#242B36]">
+            Digital Marketing
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-6">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-xl">
+        <div class="relative p-4 max-h-[224px] overflow-hidden">
+          <img src="./images/service_logo.png" class="absolute right-6 top-6" alt="">
+          <img src="./images/service_img.png" class="h-full w-full object-cover" alt="">
+        </div>
+        <div class="px-4">
+          <p class="py-3 font-poppins text-base text-[#414E62]">Design & Creative</p>
+          <h4 class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+            I will do professional figma design for website UI UX and mobile app desi....
+          </h4>
+          <div class="flex gap-1 items-center py-3 border-b border-[#1B2129]/10">
+            <img src="./images/star.png" class="w-5 h-5" alt="">
+            <p class="font-poppins font-medium text-base text-[#3B4759]">4.0</p>
+            <p class="font-poppins text-sm text-[#414E62]">(3 Reviews)</p>
+          </div>
+          <div class="pt-3 pb-4 flex justify-between">
+            <div class="flex gap-2 items-center">
+              <img src="./images/profile.png" class="w-9 h-9 rounded-full object-cover" alt="">
+              <p class="font-poppins font-medium text-base text-[#242B36]">Robert Bross</p>
+            </div>
+            <div class="flex gap-1 items-center">
+              <p class="font-poppins text-sm text-[#414E62]">Starting at:</p>
+              <p class="font-poppins font-semibold text-base text-[#242B36]">$29</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-xl">
+        <div class="relative p-4 max-h-[224px] overflow-hidden">
+          <img src="./images/service_logo.png" class="absolute right-6 top-6" alt="">
+          <img src="./images/service_2.png" class="h-full w-full object-cover" alt="">
+        </div>
+        <div class="px-4">
+          <p class="py-3 font-poppins text-base text-[#414E62]">Design & Creative</p>
+          <h4 class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+            I will do professional figma design for website UI UX and mobile app desi....
+          </h4>
+          <div class="flex gap-1 items-center py-3 border-b border-[#1B2129]/10">
+            <img src="./images/star.png" class="w-5 h-5" alt="">
+            <p class="font-poppins font-medium text-base text-[#3B4759]">4.0</p>
+            <p class="font-poppins text-sm text-[#414E62]">(3 Reviews)</p>
+          </div>
+          <div class="pt-3 pb-4 flex justify-between">
+            <div class="flex gap-2 items-center">
+              <img src="./images/profile.png" class="w-9 h-9 rounded-full object-cover" alt="">
+              <p class="font-poppins font-medium text-base text-[#242B36]">Robert Bross</p>
+            </div>
+            <div class="flex gap-1 items-center">
+              <p class="font-poppins text-sm text-[#414E62]">Starting at:</p>
+              <p class="font-poppins font-semibold text-base text-[#242B36]">$29</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="w-full max-w-[424px] bg-white rounded-xl">
+  <div class="p-4 w-full h-full max-h-[224px] overflow-hidden relative">
+    <!-- left arrow -->
+    <div class="cursor-pointer absolute h-10 w-10 rounded-full bg-white shadow-[0_6px_10px_0_rgba(0,0,0,0.1)] left-5 top-[45%] flex items-center justify-center">
+      <span class="text-2xl">&#8592;</span>
+    </div>
+    <!-- right arrow -->
+    <div class="cursor-pointer absolute h-10 w-10 rounded-full bg-white shadow-[0_6px_10px_0_rgba(0,0,0,0.1)] right-5 top-[45%] flex items-center justify-center">
+      <span class="text-2xl">&#8594;</span>
+    </div>
+
+    <!-- service logo -->
+    <img src="/images/service_logo.png" class="absolute right-6.5 top-6" alt="Service Logo" />
+
+    <!-- service image -->
+    <img src="/images/service_3.png" class="h-full w-full object-cover" alt="Service" />
+  </div>
+
+  <div class="px-4">
+    <p class="py-3 font-poppins font-normal text-base text-[#414E62]">
+      Design & Creative
+    </p>
+    <h4 class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+      I will do professional figma design for website UI UX and mobile app desi....
+    </h4>
+
+    <!-- rating -->
+    <div class="flex gap-1 items-center py-3 border-b-2 border-[#1B2129]/10">
+      <div class="h-full w-full max-w-5 max-h-5">
+        <img src="/images/star.png" class="h-full w-full object-cover" alt="Star Rating" />
+      </div>
+      <p class="font-poppins font-medium text-base leading-6 text-[#3B4759]">4.0</p>
+      <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">(3 Reviews)</p>
+    </div>
+
+    <!-- profile and price -->
+    <div class="pt-3 pb-4 flex justify-between">
+      <div class="flex gap-1.5 items-center">
+        <div class="w-full h-full max-h-9 max-w-9 overflow-hidden">
+          <img src="/images/profile.png" class="h-full w-full object-cover" alt="Profile" />
+        </div>
+        <p class="font-poppins font-medium text-base leading-6 text-[#242B36]">
+          Robert Bross
+        </p>
+      </div>
+      <div class="flex gap-1 items-center">
+        <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">
+          Starting at:
+        </p>
+        <p class="font-poppins font-semibold text-base leading-6 text-[#242B36]">
+          $29
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-xl">
+        <div class="relative p-4 max-h-[224px] overflow-hidden">
+          <img src="./images/service_logo.png" class="absolute right-6 top-6" alt="">
+          <img src="./images/service_4.png" class="h-full w-full object-cover" alt="">
+        </div>
+        <div class="px-4">
+          <p class="py-3 font-poppins text-base text-[#414E62]">Design & Creative</p>
+          <h4 class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+            I will do professional figma design for website UI UX and mobile app desi....
+          </h4>
+          <div class="flex gap-1 items-center py-3 border-b border-[#1B2129]/10">
+            <img src="./images/star.png" class="w-5 h-5" alt="">
+            <p class="font-poppins font-medium text-base text-[#3B4759]">4.0</p>
+            <p class="font-poppins text-sm text-[#414E62]">(3 Reviews)</p>
+          </div>
+          <div class="pt-3 pb-4 flex justify-between">
+            <div class="flex gap-2 items-center">
+              <img src="./images/profile.png" class="w-9 h-9 rounded-full object-cover" alt="">
+              <p class="font-poppins font-medium text-base text-[#242B36]">Robert Bross</p>
+            </div>
+            <div class="flex gap-1 items-center">
+              <p class="font-poppins text-sm text-[#414E62]">Starting at:</p>
+              <p class="font-poppins font-semibold text-base text-[#242B36]">$29</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-white rounded-xl">
+        <div class="relative p-4 max-h-[224px] overflow-hidden">
+          <img src="./images/service_logo.png" class="absolute right-6 top-6" alt="">
+          <img src="./images/service_5.png" class="h-full w-full object-cover" alt="">
+        </div>
+        <div class="px-4">
+          <p class="py-3 font-poppins text-base text-[#414E62]">Design & Creative</p>
+          <h4 class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+            I will do professional figma design for website UI UX and mobile app desi....
+          </h4>
+          <div class="flex gap-1 items-center py-3 border-b border-[#1B2129]/10">
+            <img src="./images/star.png" class="w-5 h-5" alt="">
+            <p class="font-poppins font-medium text-base text-[#3B4759]">4.0</p>
+            <p class="font-poppins text-sm text-[#414E62]">(3 Reviews)</p>
+          </div>
+          <div class="pt-3 pb-4 flex justify-between">
+            <div class="flex gap-2 items-center">
+              <img src="./images/profile.png" class="w-9 h-9 rounded-full object-cover" alt="">
+              <p class="font-poppins font-medium text-base text-[#242B36]">Robert Bross</p>
+            </div>
+            <div class="flex gap-1 items-center">
+              <p class="font-poppins text-sm text-[#414E62]">Starting at:</p>
+              <p class="font-poppins font-semibold text-base text-[#242B36]">$29</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-white rounded-xl">
+        <div class="relative p-4 max-h-[224px] overflow-hidden">
+          <img src="./images/service_logo.png" class="absolute right-6 top-6" alt="">
+          <img src="./images/service_6.png" class="h-full w-full object-cover" alt="">
+        </div>
+        <div class="px-4">
+          <p class="py-3 font-poppins text-base text-[#414E62]">Design & Creative</p>
+          <h4 class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+            I will do professional figma design for website UI UX and mobile app desi....
+          </h4>
+          <div class="flex gap-1 items-center py-3 border-b border-[#1B2129]/10">
+            <img src="./images/star.png" class="w-5 h-5" alt="">
+            <p class="font-poppins font-medium text-base text-[#3B4759]">4.0</p>
+            <p class="font-poppins text-sm text-[#414E62]">(3 Reviews)</p>
+          </div>
+          <div class="pt-3 pb-4 flex justify-between">
+            <div class="flex gap-2 items-center">
+              <img src="./images/profile.png" class="w-9 h-9 rounded-full object-cover" alt="">
+              <p class="font-poppins font-medium text-base text-[#242B36]">Robert Bross</p>
+            </div>
+            <div class="flex gap-1 items-center">
+              <p class="font-poppins text-sm text-[#414E62]">Starting at:</p>
+              <p class="font-poppins font-semibold text-base text-[#242B36]">$29</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Button -->
+    <div class="mt-10 w-fit flex items-center bg-[#007456] gap-1 border-2 border-[#007456] rounded-lg py-2.5 px-4.5 mx-auto">
+      <a href="#" class="font-poppins font-medium text-sm leading-5 text-white">All Services</a>
+      <span class="pt-[1px] text-white text-lg">→</span>
+    </div>
+  </div>
+</section>
+                                      <!-- Latest Job Section -->
+<section class="py-[120px]">
+  <div class="w-full max-w-[1320px] mx-auto px-4">
+    <!-- Heading -->
+    <div class="pb-10">
+      <h2 class="font-poppins font-medium text-4xl leading-11 text-[#242B36]">
+        Latest Job
+      </h2>
+    </div>
+
+    <!-- Cards Wrapper -->
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Card 1 -->
+      <div class="w-full px-6 py-8 border-2 rounded-xl border-[#1B2129]/10">
+        <h3 class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+          Logo Design for Business Loan Brokerage
+        </h3>
+
+        <div class="flex items-center gap-2.5 py-2">
+          <p class="font-poppins text-base leading-6 text-[#414E62]">
+            Jun 5, 2025
+          </p>
+          <div class="h-1.5 w-1.5 rounded bg-[#FA8C00]"></div>
+          <p class="font-poppins font-medium text-base leading-6 text-[#242B36]">
+            MidLevel
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <p class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+            $260
+          </p>
+          <div class="py-1.5 px-3.5 rounded-full bg-[#ECEDEF] font-poppins font-medium text-sm leading-6 text-[#3B4759]">
+            Fixed
+          </div>
+          <p class="font-poppins text-base leading-6 text-[#414E62]">
+            Posted 3 hours ago
+          </p>
+        </div>
+
+        <p class="font-poppins text-base leading-6 text-[#3B4759] py-4">
+          We are seeking a talent graphic designer to create a professional logo for Our....
+        </p>
+
+        <div class="flex gap-2 flex-wrap">
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Business Card Design
+          </div>
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Graphic Design
+          </div>
+        </div>
+
+        <div class="flex gap-2 pt-2 flex-wrap">
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Graphic Design
+          </div>
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Adobe Illustrator
+          </div>
+        </div>
+
+        <div class="flex items-center gap-1 pt-4">
+          <a href="#" class="font-poppins font-medium text-sm text-[#007456]">
+            View More
+          </a>
+          <span class="text-lg text-[#007456]">→</span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="w-full px-6 py-8 border-2 rounded-xl border-[#1B2129]/10">
+        <h3 class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+          Logo Design for Business Loan Brokerage
+        </h3>
+        <div class="flex items-center gap-2.5 py-2">
+          <p class="font-poppins text-base leading-6 text-[#414E62]">
+            Jun 5, 2025
+          </p>
+          <div class="h-1.5 w-1.5 rounded bg-[#FA8C00]"></div>
+          <p class="font-poppins font-medium text-base leading-6 text-[#242B36]">
+            MidLevel
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <p class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+            $260
+          </p>
+          <div class="py-1.5 px-3.5 rounded-full bg-[#ECEDEF] font-poppins font-medium text-sm leading-6 text-[#3B4759]">
+            Fixed
+          </div>
+          <p class="font-poppins text-base leading-6 text-[#414E62]">
+            Posted 3 hours ago
+          </p>
+        </div>
+        <p class="font-poppins text-base leading-6 text-[#3B4759] py-4">
+          We are seeking a talent graphic designer to create a professional logo for Our....
+        </p>
+        <div class="flex gap-2 flex-wrap">
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Business Card Design
+          </div>
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Graphic Design
+          </div>
+        </div>
+        <div class="flex gap-2 pt-2 flex-wrap">
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Graphic Design
+          </div>
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Adobe Illustrator
+          </div>
+        </div>
+        <div class="flex items-center gap-1 pt-4">
+          <a href="#" class="font-poppins font-medium text-sm text-[#007456]">
+            View More
+          </a>
+          <span class="text-lg text-[#007456]">→</span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="w-full px-6 py-8 border-2 rounded-xl border-[#1B2129]/10">
+        <h3 class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+          Logo Design for Business Loan Brokerage
+        </h3>
+        <div class="flex items-center gap-2.5 py-2">
+          <p class="font-poppins text-base leading-6 text-[#414E62]">
+            Jun 5, 2025
+          </p>
+          <div class="h-1.5 w-1.5 rounded bg-[#FA8C00]"></div>
+          <p class="font-poppins font-medium text-base leading-6 text-[#242B36]">
+            MidLevel
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <p class="font-poppins font-medium text-xl leading-7 text-[#242B36]">
+            $260
+          </p>
+          <div class="py-1.5 px-3.5 rounded-full bg-[#ECEDEF] font-poppins font-medium text-sm leading-6 text-[#3B4759]">
+            Fixed
+          </div>
+          <p class="font-poppins text-base leading-6 text-[#414E62]">
+            Posted 3 hours ago
+          </p>
+        </div>
+        <p class="font-poppins text-base leading-6 text-[#3B4759] py-4">
+          We are seeking a talent graphic designer to create a professional logo for Our....
+        </p>
+        <div class="flex gap-2 flex-wrap">
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Business Card Design
+          </div>
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Graphic Design
+          </div>
+        </div>
+        <div class="flex gap-2 pt-2 flex-wrap">
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Graphic Design
+          </div>
+          <div class="w-fit px-3.5 py-1.5 font-poppins text-sm text-[#414E62] border-2 border-[#C4C8CE] rounded-2xl">
+            Adobe Illustrator
+          </div>
+        </div>
+        <div class="flex items-center gap-1 pt-4">
+          <a href="#" class="font-poppins font-medium text-sm text-[#007456]">
+            View More
+          </a>
+          <span class="text-lg text-[#007456]">→</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+                                      <!-- Hire the Best Section -->
+<section class="mb-20 relative z-0">
+  <!-- Background block -->
+  <div class="bg-[#F2F8F7] z-10 w-[70%] h-[90%] absolute top-0"></div>
+
+  <!-- Content container -->
+  <div class="relative z-50 w-full flex flex-col lg:flex-row gap-12 lg:gap-[120px] max-w-[1320px] mx-auto py-[80px] lg:py-[150px] px-4">
+    
+    <!-- Left content -->
+    <div class="w-full lg:w-1/2 py-8 lg:py-16">
+      <h2 class="font-poppins font-medium text-3xl lg:text-4xl leading-9 text-[#242B36] pb-8 lg:pb-11">
+        All You Need to Hire The Best
+      </h2>
+
+      <!-- Item 1 -->
+      <div class="flex gap-3 pb-6 lg:pb-0">
+        <div class="h-[32px] w-[32px] shrink-0">
+          <img src="images/hb_icon.png" alt="Verified Professionals" class="w-full h-full object-cover" />
+        </div>
+        <div>
+          <h4 class="font-poppins font-medium text-lg leading-[26px]">
+            Verified Professionals
+          </h4>
+          <p class="font-poppins text-base leading-6 text-[#3B4759]">
+            Work with skilled freelancers who pass quality checks and
+            portfolio reviews.
+          </p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="flex gap-3 pb-6 lg:py-8">
+        <div class="h-[32px] w-[32px] shrink-0">
+          <img src="images/hb_2.png" alt="Pay Only for Results" class="w-full h-full object-cover" />
+        </div>
+        <div>
+          <h4 class="font-poppins font-medium text-lg leading-[26px]">
+            Pay Only for Results
+          </h4>
+          <p class="font-poppins text-base leading-6 text-[#3B4759]">
+            Release payment once your project is successfully completed.
+          </p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="flex gap-3">
+        <div class="h-[32px] w-[32px] shrink-0">
+          <img src="images/hb_3.png" alt="Secure & Transparent" class="w-full h-full object-cover" />
+        </div>
+        <div>
+          <h4 class="font-poppins font-medium text-lg leading-[26px]">
+            Secure & Transparent
+          </h4>
+          <p class="font-poppins text-base leading-6 text-[#3B4759]">
+            Built-in tools for communication, file sharing, and safe
+            payments.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right image -->
+    <div class="w-full lg:w-1/2">
+      <img src="images/hire.png" alt="Hire illustration" class="w-full h-auto object-cover" />
+    </div>
+  </div>
+</section>
+
+
+                                      <!-- about us -->
+<section class="relative z-0 py-30">
+  <div class="relative z-50 w-full max-w-[1320px] mx-auto px-4">
+    <div>
+      <h2 class="font-poppins font-medium text-4xl leading-11 text-[#242B36] pb-15 text-center">
+        What Freelancer are Thinking <br /> About Us
+      </h2>
+    </div>
+
+    <!-- cards -->
+    <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+      <!-- single card -->
+      <div class="w-full py-5 px-5 shadow-[0_4px_25px_0_rgba(0,0,0,0.04)]">
+        <div class="flex flex-col items-center mb-6">
+          <div class="h-[64px] w-[64px] mx-auto">
+            <img src="/images/freelance-profile.png" class="w-full h-full object-cover" alt="Freelancer" />
+          </div>
+          <p class="py-2 font-poppins font-medium text-lg leading-6.5 text-[#242B36]">Esther Howard</p>
+          <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">Professional Developer</p>
+        </div>
+        <p class="font-poppins font-normal text-base leading-6 text-[#242B36] text-center mb-6">
+          Joining this marketplace changed my career. I <br /> can showcase my skills, connect with real <br />
+          clients, and get paid on time. It feels amazing to ,<br /> grow my freelance journey here.
+        </p>
+        <div class="h-10 w-10 mx-auto">
+          <img src="/images/cmt_icon.png" class="w-full h-full object-cover" alt="Comment Icon" />
+        </div>
+      </div>
+
+      <!-- single card -->
+      <div class="w-full py-5 px-5 shadow-[0_4px_25px_0_rgba(0,0,0,0.04)]">
+        <div class="flex flex-col items-center mb-6">
+          <div class="h-[64px] w-[64px] mx-auto">
+            <img src="/images/profile_2.png" class="w-full h-full object-cover" alt="Freelancer" />
+          </div>
+          <p class="py-2 font-poppins font-medium text-lg leading-6.5 text-[#242B36]">Jane Cooper</p>
+          <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">Product Designer</p>
+        </div>
+        <p class="font-poppins font-normal text-base leading-6 text-[#242B36] text-center mb-6">
+          Joining this marketplace changed my career. I <br /> can showcase my skills, connect with real <br />
+          clients, and get paid on time. It feels amazing to ,<br /> grow my freelance journey here.
+        </p>
+        <div class="h-10 w-10 mx-auto">
+          <img src="/images/cmt_icon.png" class="w-full h-full object-cover" alt="Comment Icon" />
+        </div>
+      </div>
+
+      <!-- single card -->
+      <div class="w-full py-5 px-5 shadow-[0_4px_25px_0_rgba(0,0,0,0.04)]">
+        <div class="flex flex-col items-center mb-6">
+          <div class="h-[64px] w-[64px] mx-auto">
+            <img src="/images/profile_3.png" class="w-full h-full object-cover" alt="Freelancer" />
+          </div>
+          <p class="py-2 font-poppins font-medium text-lg leading-6.5 text-[#242B36]">Wade Warren</p>
+          <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">AI Services</p>
+        </div>
+        <p class="font-poppins font-normal text-base leading-6 text-[#242B36] text-center mb-6">
+          Joining this marketplace changed my career. I <br /> can showcase my skills, connect with real <br />
+          clients, and get paid on time. It feels amazing to ,<br /> grow my freelance journey here.
+        </p>
+        <div class="h-10 w-10 mx-auto">
+          <img src="/images/cmt_icon.png" class="w-full h-full object-cover" alt="Comment Icon" />
+        </div>
+      </div>
+
+      <!-- single card -->
+      <div class="w-full py-5 px-5 shadow-[0_4px_25px_0_rgba(0,0,0,0.04)]">
+        <div class="flex flex-col items-center mb-6">
+          <div class="h-[64px] w-[64px] mx-auto">
+            <img src="/images/profile_4.png" class="w-full h-full object-cover" alt="Freelancer" />
+          </div>
+          <p class="py-2 font-poppins font-medium text-lg leading-6.5 text-[#242B36]">Jacob Jones</p>
+          <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">Programmer</p>
+        </div>
+        <p class="font-poppins font-normal text-base leading-6 text-[#242B36] text-center mb-6">
+          Joining this marketplace changed my career. I <br /> can showcase my skills, connect with real <br />
+          clients, and get paid on time. It feels amazing to ,<br /> grow my freelance journey here.
+        </p>
+        <div class="h-10 w-10 mx-auto">
+          <img src="/images/cmt_icon.png" class="w-full h-full object-cover" alt="Comment Icon" />
+        </div>
+      </div>
+
+      <!-- single card -->
+      <div class="w-full py-5 px-5 shadow-[0_4px_25px_0_rgba(0,0,0,0.04)]">
+        <div class="flex flex-col items-center mb-6">
+          <div class="h-[64px] w-[64px] mx-auto">
+            <img src="/images/profile_5.png" class="w-full h-full object-cover" alt="Freelancer" />
+          </div>
+          <p class="py-2 font-poppins font-medium text-lg leading-6.5 text-[#242B36]">Robert Fox</p>
+          <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">Customer Support</p>
+        </div>
+        <p class="font-poppins font-normal text-base leading-6 text-[#242B36] text-center mb-6">
+          Joining this marketplace changed my career. I <br /> can showcase my skills, connect with real <br />
+          clients, and get paid on time. It feels amazing to ,<br /> grow my freelance journey here.
+        </p>
+        <div class="h-10 w-10 mx-auto">
+          <img src="/images/cmt_icon.png" class="w-full h-full object-cover" alt="Comment Icon" />
+        </div>
+      </div>
+
+      <!-- single card -->
+      <div class="w-full py-5 px-5 shadow-[0_4px_25px_0_rgba(0,0,0,0.04)]">
+        <div class="flex flex-col items-center mb-6">
+          <div class="h-[64px] w-[64px] mx-auto">
+            <img src="/images/profile.png" class="w-full h-full object-cover" alt="Freelancer" />
+          </div>
+          <p class="py-2 font-poppins font-medium text-lg leading-6.5 text-[#242B36]">Esther Howard</p>
+          <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">Professional Developer</p>
+        </div>
+        <p class="font-poppins font-normal text-base leading-6 text-[#242B36] text-center mb-6">
+          Joining this marketplace changed my career. I <br /> can showcase my skills, connect with real <br />
+          clients, and get paid on time. It feels amazing to ,<br /> grow my freelance journey here.
+        </p>
+        <div class="h-10 w-10 mx-auto">
+          <img src="/images/cmt_icon.png" class="w-full h-full object-cover" alt="Comment Icon" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+                                     <!-- download card -->
+<section class="py-30">
+  <div class="w-full max-w-[1320px] mx-auto flex flex-col md:flex-row gap-6 px-4">
+    <div class="w-full md:w-1/2 h-fit cursor-pointer">
+      <img src="/images/download_1.png" class="h-full w-full object-cover" alt="Download Card 1" />
+    </div>
+    <div class="w-full md:w-1/2 h-fit cursor-pointer">
+      <img src="/images/download_2.png" class="h-full w-full object-cover" alt="Download Card 2" />
+    </div>
+  </div>
+</section>
+
+
+                                     <!-- trending services -->
+<section class="py-20 bg-[#F2F8F7]">
+  <div class="w-full max-w-[1320px] mx-auto px-4">
+    <h2 class="font-poppins font-medium text-2xl md:text-3xl lg:text-4xl leading-tight text-[#242B36]">
+      Trending Services
+    </h2>
+
+    <div class="my-10">
+      <!-- Responsive Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- card 1 -->
+        <div class="w-full bg-white rounded-xl relative">
+          <!-- left arrow button (hide on small, show on lg) -->
+          <div
+            class="hidden lg:flex cursor-pointer absolute h-12 w-12 rounded-full bg-white shadow-[0_6px_10px_0_rgba(0,0,0,0.1)] -left-7 top-1/2 -translate-y-1/2 items-center justify-center"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-[#242B36]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+          </div>
+
+          <div class="p-4 w-full max-h-[224px] overflow-hidden relative">
+            <img src="/images/service_logo.png" class="absolute right-6 top-6 w-8 h-8" alt="Service Logo" />
+            <img src="/images/service_img.png" class="h-full w-full object-cover rounded-lg" alt="Service Image" />
+          </div>
+
+          <div class="px-4">
+            <p class="py-3 font-poppins font-normal text-sm md:text-base text-[#414E62]">
+              Design & Creative
+            </p>
+            <h4 class="font-poppins font-medium text-lg md:text-xl leading-7 text-[#242B36] line-clamp-2">
+              I will do professional figma design for website UI UX and mobile app desi....
+            </h4>
+            <div class="flex gap-1 items-center py-3 border-b border-[#1B2129]/10">
+              <img src="/images/star.png" class="h-5 w-5" alt="Star" />
+              <p class="font-poppins font-medium text-sm md:text-base text-[#3B4759]">4.0</p>
+              <p class="font-poppins font-normal text-xs md:text-sm text-[#414E62]">(3 Reviews)</p>
+            </div>
+            <div class="pt-3 pb-4 flex justify-between items-center">
+              <div class="flex gap-2 items-center">
+                <img src="/images/profile.png" class="h-9 w-9 rounded-full object-cover" alt="Profile" />
+                <p class="font-poppins font-medium text-sm md:text-base text-[#242B36]">Robert Bross</p>
+              </div>
+              <div class="flex gap-1 items-center">
+                <p class="font-poppins font-normal text-xs md:text-sm text-[#414E62]">Starting at:</p>
+                <p class="font-poppins font-semibold text-sm md:text-base text-[#242B36]">$29</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- card 2 -->
+        <div class="w-full bg-white rounded-xl">
+          <div class="p-4 w-full max-h-[224px] overflow-hidden relative">
+            <img src="/images/service_logo.png" class="absolute right-6 top-6 w-8 h-8" alt="Service Logo" />
+            <img src="/images/service_5.png" class="h-full w-full object-cover rounded-lg" alt="Service Image" />
+          </div>
+          <div class="px-4">
+            <p class="py-3 font-poppins font-normal text-sm md:text-base text-[#414E62]">Design & Creative</p>
+            <h4 class="font-poppins font-medium text-lg md:text-xl leading-7 text-[#242B36] line-clamp-2">
+              I will do professional figma design for website UI UX and mobile app desi....
+            </h4>
+            <div class="flex gap-1 items-center py-3 border-b border-[#1B2129]/10">
+              <img src="/images/star.png" class="h-5 w-5" alt="Star" />
+              <p class="font-poppins font-medium text-sm md:text-base text-[#3B4759]">4.0</p>
+              <p class="font-poppins font-normal text-xs md:text-sm text-[#414E62]">(3 Reviews)</p>
+            </div>
+            <div class="pt-3 pb-4 flex justify-between items-center">
+              <div class="flex gap-2 items-center">
+                <img src="/images/profile.png" class="h-9 w-9 rounded-full object-cover" alt="Profile" />
+                <p class="font-poppins font-medium text-sm md:text-base text-[#242B36]">Robert Bross</p>
+              </div>
+              <div class="flex gap-1 items-center">
+                <p class="font-poppins font-normal text-xs md:text-sm text-[#414E62]">Starting at:</p>
+                <p class="font-poppins font-semibold text-sm md:text-base text-[#242B36]">$29</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- card 3 -->
+        <div class="w-full bg-white rounded-xl relative">
+          <!-- right arrow button (hide on small, show on lg) -->
+          <div
+            class="hidden lg:flex cursor-pointer absolute h-12 w-12 rounded-full bg-[#FA8C00] shadow-[0_6px_10px_0_rgba(0,0,0,0.1)] -right-7 top-1/2 -translate-y-1/2 items-center justify-center"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </div>
+
+          <div class="p-4 w-full max-h-[224px] overflow-hidden relative">
+            <img src="/images/service_logo.png" class="absolute right-6 top-6 w-8 h-8" alt="Service Logo" />
+            <img src="/images/service_6.png" class="h-full w-full object-cover rounded-lg" alt="Service Image" />
+          </div>
+          <div class="px-4">
+            <p class="py-3 font-poppins font-normal text-sm md:text-base text-[#414E62]">Design & Creative</p>
+            <h4 class="font-poppins font-medium text-lg md:text-xl leading-7 text-[#242B36] line-clamp-2">
+              I will do professional figma design for website UI UX and mobile app desi....
+            </h4>
+            <div class="flex gap-1 items-center py-3 border-b border-[#1B2129]/10">
+              <img src="/images/star.png" class="h-5 w-5" alt="Star" />
+              <p class="font-poppins font-medium text-sm md:text-base text-[#3B4759]">4.0</p>
+              <p class="font-poppins font-normal text-xs md:text-sm text-[#414E62]">(3 Reviews)</p>
+            </div>
+            <div class="pt-3 pb-4 flex justify-between items-center">
+              <div class="flex gap-2 items-center">
+                <img src="/images/profile.png" class="h-9 w-9 rounded-full object-cover" alt="Profile" />
+                <p class="font-poppins font-medium text-sm md:text-base text-[#242B36]">Robert Bross</p>
+              </div>
+              <div class="flex gap-1 items-center">
+                <p class="font-poppins font-normal text-xs md:text-sm text-[#414E62]">Starting at:</p>
+                <p class="font-poppins font-semibold text-sm md:text-base text-[#242B36]">$29</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+                                    
+                                  <!-- Choose Your Plan Section -->
+<section class="py-20">
+  <div class="w-full max-w-[1320px] mx-auto px-4">
+    <h2 class="text-center font-poppins font-medium text-2xl md:text-3xl lg:text-4xl leading-tight text-[#242B36] pb-10">
+      Choose Your Plan
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- card 1 -->
+      <div class="p-6 border-2 border-[#C4C8CE] rounded-2xl flex flex-col">
+        <h3 class="font-poppins font-medium text-lg md:text-xl leading-7 text-[#242B36]">
+          Free Plan
+        </h3>
+
+        <div class="flex pt-3 items-center">
+          <span class="font-poppins font-medium text-xl md:text-2xl text-[#414E62]">$</span>
+          <span class="font-poppins font-semibold text-3xl md:text-4xl text-[#242B36]">0</span>
+          <span class="font-poppins font-normal text-sm md:text-base text-[#414E62]">/month</span>
+        </div>
+
+        <p class="font-poppins font-normal text-sm md:text-base text-[#414E62] py-4">
+          For starting out teams building apps for many <br /> public & private users
+        </p>
+
+        <button
+          class="w-full md:w-auto flex items-center justify-center text-white bg-[#007456] px-6 md:px-12 py-2.5 rounded-xl gap-2">
+          Start Free Trial
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+
+        <div>
+          <h4 class="font-poppins font-medium text-base text-[#242B36] py-6">
+            Marketplace Plan include:
+          </h4>
+          <ul class="flex flex-col gap-4">
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Get while register</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Must register as a freelancer</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> One time get</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Use for job proposal</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Totally Free</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Get only once</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> 20 connects free for job</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="p-6 border-2 border-[#C4C8CE] rounded-2xl flex flex-col">
+        <h3 class="font-poppins font-medium text-lg md:text-xl leading-7 text-[#242B36]">
+          Standard Plan
+        </h3>
+
+        <div class="flex pt-3 items-center">
+          <span class="font-poppins font-medium text-xl md:text-2xl text-[#414E62]">$</span>
+          <span class="font-poppins font-semibold text-3xl md:text-4xl text-[#242B36]">19</span>
+          <span class="font-poppins font-normal text-sm md:text-base text-[#414E62]">/month</span>
+        </div>
+
+        <p class="font-poppins font-normal text-sm md:text-base text-[#414E62] py-4">
+          Perfect for growing teams that need more <br /> features and flexibility
+        </p>
+
+        <button
+          class="w-full md:w-auto flex items-center justify-center text-white bg-[#007456] px-6 md:px-12 py-2.5 rounded-xl gap-2">
+          Get Started
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+
+        <div>
+          <h4 class="font-poppins font-medium text-base text-[#242B36] py-6">
+            Standard Plan include:
+          </h4>
+          <ul class="flex flex-col gap-4">
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> 100 connects/month</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Premium support</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Job proposal boost</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Access to exclusive jobs</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Profile visibility increase</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="p-6 border-2 border-[#C4C8CE] rounded-2xl flex flex-col">
+        <h3 class="font-poppins font-medium text-lg md:text-xl leading-7 text-[#242B36]">
+          Premium Plan
+        </h3>
+
+        <div class="flex pt-3 items-center">
+          <span class="font-poppins font-medium text-xl md:text-2xl text-[#414E62]">$</span>
+          <span class="font-poppins font-semibold text-3xl md:text-4xl text-[#242B36]">49</span>
+          <span class="font-poppins font-normal text-sm md:text-base text-[#414E62]">/month</span>
+        </div>
+
+        <p class="font-poppins font-normal text-sm md:text-base text-[#414E62] py-4">
+          Best for agencies and professionals <br /> who need maximum exposure
+        </p>
+
+        <button
+          class="w-full md:w-auto flex items-center justify-center text-white bg-[#007456] px-6 md:px-12 py-2.5 rounded-xl gap-2">
+          Upgrade Now
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+
+        <div>
+          <h4 class="font-poppins font-medium text-base text-[#242B36] py-6">
+            Premium Plan include:
+          </h4>
+          <ul class="flex flex-col gap-4">
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Unlimited connects</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Dedicated account manager</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Job proposal priority</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Featured freelancer status</li>
+            <li class="flex gap-2 items-center"><img src="/images/slect_logo.png" class="h-5 w-5 object-cover" alt="check" /> Advanced analytics</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+                                  <!-- Browse Service by Categories Section -->
+<section class="py-[120px] bg-[#F2F8F7]">
+  <div class="w-full max-w-[1320px] mx-auto px-4">
+    <!-- Header -->
+    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 mb-10">
+      <h2 class="font-poppins font-medium text-2xl sm:text-3xl lg:text-4xl text-[#242B36] leading-tight">
+        Browse Service by Categories
+      </h2>
+      <div class="py-2 px-4 border-2 border-[#007456] rounded-lg w-full sm:w-auto max-w-48 flex justify-center items-center">
+        <a href="#" class="pr-1.5 font-poppins font-medium text-base leading-6 text-[#007456]">
+          View all Services
+        </a>
+        <span class="inline text-xl text-[#007456]">&#8599;</span>
+      </div>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1 -->
+      <div class="relative w-full h-[360px] bg-cover bg-center rounded-xl overflow-hidden" style="background-image: url('/images/service_categories.png');">
+        <!-- Left arrow -->
+        <div class="absolute cursor-pointer h-14 w-14 rounded-full bg-white shadow-md left-[-28px] top-1/2 -translate-y-1/2 flex items-center justify-center">
+          <span class="text-2xl">&#8592;</span>
+        </div>
+        <div class="absolute bottom-6 left-6 text-white">
+          <p class="font-poppins text-base leading-7 font-normal">8 Services</p>
+          <h4 class="font-poppins font-medium text-xl leading-7">Web Development</h4>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="relative w-full h-[360px] bg-cover bg-center rounded-xl overflow-hidden" style="background-image: url('/images/service_categories_2.png');">
+        <div class="absolute bottom-6 left-6 text-white">
+          <p class="font-poppins text-base leading-7 font-normal">12 Services</p>
+          <h4 class="font-poppins font-medium text-xl leading-7">Content Writer</h4>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="relative w-full h-[360px] bg-cover bg-center rounded-xl overflow-hidden" style="background-image: url('/images/service_categories_3.png');">
+        <div class="absolute bottom-6 left-6 text-white">
+          <p class="font-poppins text-base leading-7 font-normal">25 Services</p>
+          <h4 class="font-poppins font-medium text-xl leading-7">Design &amp; Creative</h4>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="relative w-full h-[360px] bg-cover bg-center rounded-xl overflow-hidden" style="background-image: url('/images/service_categories_4.png');">
+        <!-- Right arrow -->
+        <div class="absolute cursor-pointer h-14 w-14 rounded-full bg-[#FA8C00] shadow-md right-[-28px] top-1/2 -translate-y-1/2 flex items-center justify-center">
+          <span class="text-2xl text-white">&#8594;</span>
+        </div>
+        <div class="absolute bottom-6 left-6 text-white">
+          <p class="font-poppins text-base leading-7 font-normal">9 Services</p>
+          <h4 class="font-poppins font-medium text-xl leading-7">SEO Expert</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+                                      <!-- top rated freelancer -->
+<section class="py-[120px] w-full max-w-[1320px] mx-auto px-4">
+  <!-- header -->
+  <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 mb-10">
+    <h2 class="font-poppins font-medium text-2xl sm:text-3xl lg:text-4xl text-[#242B36] leading-tight">
+      Top Rated Freelancers
+    </h2>
+    <div class="py-2 border-2 border-[#007456] rounded-lg w-full sm:w-auto max-w-40 flex justify-center items-center">
+      <a href="#" class="pr-1.5 font-poppins font-medium text-base leading-6 text-[#007456]">
+        Browse all
+      </a>
+      <span class="inline text-xl text-[#007456]">&#8599;</span>
+    </div>
+  </div>
+
+  <!-- cards -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <!-- card 1 -->
+    <div class="p-7 w-full border-2 border-[#C4C8CE] rounded-2xl">
+      <div class="flex gap-3 flex-col sm:flex-row">
+        <div class="h-20 w-20 mx-auto sm:mx-0">
+          <img src="/images/freelance_1.png" class="h-full w-full object-cover rounded-full" />
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <p class="font-poppins font-medium text-lg sm:text-xl leading-7 text-[#242B36]">Guy Hawkins</p>
+            <div class="py-1 px-2 bg-[#007456]/15 text-[#007456] font-poppins font-medium text-xs sm:text-sm leading-5 rounded-4xl">
+              Vetted Pro
+            </div>
+          </div>
+          <div class="flex items-center pb-1.5 gap-1">
+            <div class="h-5 w-5">
+              <img src="/images/star.png" class="h-full w-full object-cover" />
+            </div>
+            <p class="font-poppins font-medium text-sm leading-5 text-[#242B36]">4.0</p>
+            <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">(212)</p>
+          </div>
+          <p class="font-poppins font-normal text-base leading-6 text-[#242B36] pt-1.5">Graphic &amp; UI UX Designer</p>
+        </div>
+      </div>
+
+      <div class="py-3 mt-3 flex flex-wrap gap-2.5">
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Figma</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Mobile App</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Branding</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Sales Copy</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5 items-center">
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Adobe Photoshop</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Flyer template</span>
+        <p class="font-poppins font-medium text-sm leading-5 text-[#242B36]">+1</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:justify-between py-6 gap-6">
+        <div>
+          <p class="font-poppins font-medium text-base text-[#242B36]">Location:</p>
+          <p class="font-poppins font-normal text-base text-[#414E62]">Nicosia, Cyprus</p>
+        </div>
+        <div>
+          <p class="font-poppins font-medium text-base text-[#242B36]">Rate:</p>
+          <p class="font-poppins font-normal text-base text-[#414E62]">$25-$30 / hr</p>
+        </div>
+      </div>
+
+      <div class="w-full sm:w-fit flex justify-center sm:justify-start items-center gap-1 border-2 border-[#007456] rounded-lg py-2.5 px-4.5">
+        <a href="#" class="font-poppins font-medium text-sm leading-5 text-[#007456]">View Profile</a>
+        <span class="text-lg text-[#007456]">&#8599;</span>
+      </div>
+    </div>
+
+    <!-- card 2 -->
+    <div class="p-7 w-full border-2 border-[#C4C8CE] rounded-2xl">
+      <div class="flex gap-3 flex-col sm:flex-row">
+        <div class="h-20 w-20 mx-auto sm:mx-0">
+          <img src="/images/freelance_2.png" class="h-full w-full object-cover rounded-full" />
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <p class="font-poppins font-medium text-lg sm:text-xl leading-7 text-[#242B36]">Courtney Henry</p>
+            <div class="py-1 px-2 bg-[#FFCD1C]/15 text-[#FFCD1C] font-poppins font-medium text-xs sm:text-sm leading-5 rounded-4xl">
+              Vetted Pro
+            </div>
+          </div>
+          <div class="flex items-center pb-1.5 gap-1">
+            <div class="h-5 w-5">
+              <img src="/images/star.png" class="h-full w-full object-cover" />
+            </div>
+            <p class="font-poppins font-medium text-sm leading-5 text-[#242B36]">5.0</p>
+            <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">(356)</p>
+          </div>
+          <p class="font-poppins font-normal text-base leading-6 text-[#242B36] pt-1.5">Web Developer</p>
+        </div>
+      </div>
+
+      <div class="py-3 mt-3 flex flex-wrap gap-2.5">
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">React</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Next.js</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Tailwind</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Node.js</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5 items-center">
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">MongoDB</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">API Dev</span>
+        <p class="font-poppins font-medium text-sm leading-5 text-[#242B36]">+2</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:justify-between py-6 gap-6">
+        <div>
+          <p class="font-poppins font-medium text-base text-[#242B36]">Location:</p>
+          <p class="font-poppins font-normal text-base text-[#414E62]">Berlin, Germany</p>
+        </div>
+        <div>
+          <p class="font-poppins font-medium text-base text-[#242B36]">Rate:</p>
+          <p class="font-poppins font-normal text-base text-[#414E62]">$40-$50 / hr</p>
+        </div>
+      </div>
+
+      <div class="w-full sm:w-fit flex justify-center sm:justify-start items-center gap-1 border-2 border-[#007456] rounded-lg py-2.5 px-4.5">
+        <a href="#" class="font-poppins font-medium text-sm leading-5 text-[#007456]">View Profile</a>
+        <span class="text-lg text-[#007456]">&#8599;</span>
+      </div>
+    </div>
+
+    <!-- card 3 -->
+    <div class="p-7 w-full border-2 border-[#C4C8CE] rounded-2xl">
+      <div class="flex gap-3 flex-col sm:flex-row">
+        <div class="h-20 w-20 mx-auto sm:mx-0">
+          <img src="/images/freelance_3.png" class="h-full w-full object-cover rounded-full" />
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <p class="font-poppins font-medium text-lg sm:text-xl leading-7 text-[#242B36]">Brooklyn Simmons</p>
+            <div class="py-1 px-2 bg-[#FF5733]/15 text-[#FF5733] font-poppins font-medium text-xs sm:text-sm leading-5 rounded-4xl">
+              Vetted Pro
+            </div>
+          </div>
+          <div class="flex items-center pb-1.5 gap-1">
+            <div class="h-5 w-5">
+              <img src="/images/star.png" class="h-full w-full object-cover" />
+            </div>
+            <p class="font-poppins font-medium text-sm leading-5 text-[#242B36]">4.8</p>
+            <p class="font-poppins font-normal text-sm leading-5 text-[#414E62]">(189)</p>
+          </div>
+          <p class="font-poppins font-normal text-base leading-6 text-[#242B36] pt-1.5">Content Writer</p>
+        </div>
+      </div>
+
+      <div class="py-3 mt-3 flex flex-wrap gap-2.5">
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Copywriting</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">SEO</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Blogging</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Storytelling</span>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5 items-center">
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Creative Writing</span>
+        <span class="py-1.5 px-2 bg-[#ECEDEF] rounded-lg text-sm text-[#3B4759]">Marketing Copy</span>
+        <p class="font-poppins font-medium text-sm leading-5 text-[#242B36]">+3</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:justify-between py-6 gap-6">
+        <div>
+          <p class="font-poppins font-medium text-base text-[#242B36]">Location:</p>
+          <p class="font-poppins font-normal text-base text-[#414E62]">Toronto, Canada</p>
+        </div>
+        <div>
+          <p class="font-poppins font-medium text-base text-[#242B36]">Rate:</p>
+          <p class="font-poppins font-normal text-base text-[#414E62]">$30-$35 / hr</p>
+        </div>
+      </div>
+
+      <div class="w-full sm:w-fit flex justify-center sm:justify-start items-center gap-1 border-2 border-[#007456] rounded-lg py-2.5 px-4.5">
+        <a href="#" class="font-poppins font-medium text-sm leading-5 text-[#007456]">View Profile</a>
+        <span class="text-lg text-[#007456]">&#8599;</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+ 
+                                     
+                                           <!-- Get Started Section -->
+<section class="mb-20 px-4">
+  <div class="w-full max-w-[1320px] mx-auto bg-gradient-to-r from-[#007456]/10 to-[#FA8C00]/10 rounded-xl">
+    <div class="mx-auto py-10 md:py-16 lg:py-20 px-4 sm:px-8 md:px-12">
+      <!-- Heading -->
+      <h2 class="text-center font-poppins font-semibold text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug text-[#242B36]">
+        Get Started with Xilancer
+      </h2>
+      <!-- Subtitle -->
+      <p class="text-center font-poppins font-normal text-sm sm:text-base md:text-lg leading-6 md:leading-7 text-[#414E62] pt-4 sm:pt-6 pb-6 sm:pb-8 max-w-2xl mx-auto">
+        Connect with top freelancers or showcase your skills to clients worldwide. 
+        Start your journey today and turn ideas into successful projects.
+      </p>
+      <!-- CTA Button -->
+      <div class="w-fit flex items-center bg-[#FA8C00] gap-1 rounded-lg py-2.5 px-5 sm:px-6 mx-auto hover:bg-[#e57d00] transition-colors duration-200">
+        <a href="#" class="font-poppins font-medium text-sm sm:text-base leading-5 text-white">
+          Join Free
+        </a>
+        <span class="text-base sm:text-lg text-white">&#8599;</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+                                     
+                                                 <!-- Footer Section -->
+<footer class="bg-[url('/images/Footer.png')] bg-cover bg-center overflow-hidden">
+  <div class="bg-[#000000]/95">
+    <div class="w-full max-w-[1320px] mx-auto px-4 sm:px-6 md:px-8">
+      
+      <!-- Top Footer Links -->
+      <div class="pt-12 md:pt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 border-b border-b-[#414E62] pb-12 cursor-pointer">
+        
+        <!-- About -->
+        <div>
+          <h2 class="text-white pb-6 font-poppins font-medium text-xl sm:text-2xl leading-8">
+            About
+          </h2>
+          <ul class="flex flex-col gap-3 text-[#C4C8CE] font-poppins font-normal text-base sm:text-lg leading-7">
+            <li>About Us</li>
+            <li>Become Seller</li>
+            <li>Find Job</li>
+            <li>Pricing</li>
+            <li>Service</li>
+            <li>Terms of Service</li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div>
+          <h2 class="text-white pb-6 font-poppins font-medium text-xl sm:text-2xl leading-8">
+            Categories
+          </h2>
+          <ul class="flex flex-col gap-3 text-[#C4C8CE] font-poppins font-normal text-base sm:text-lg leading-7">
+            <li>Design & Creative</li>
+            <li>Programming</li>
+            <li>Data</li>
+            <li>Development & IT</li>
+            <li>Writing & Translation</li>
+            <li>Finance & Accounting</li>
+            <li>Digital Marketing</li>
+            <li>Business</li>
+            <li>Photography</li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div>
+          <h2 class="text-white pb-6 font-poppins font-medium text-xl sm:text-2xl leading-8">
+            Support
+          </h2>
+          <ul class="flex flex-col gap-3 text-[#C4C8CE] font-poppins font-normal text-base sm:text-lg leading-7">
+            <li>Privacy Policy</li>
+            <li>Terms & Condition</li>
+            <li>Help & Support</li>
+            <li>Contact Us</li>
+            <li>Documentation</li>
+          </ul>
+        </div>
+
+        <!-- Subscribe -->
+        <div>
+          <h2 class="text-white pb-6 font-poppins font-medium text-xl sm:text-2xl leading-8">
+            Subscribe
+          </h2>
+          <p class="font-poppins font-normal text-sm sm:text-base leading-6 text-white pb-4">
+            Receive Xilancer news, updates, exclusive discounts and early access.
+          </p>
+          <div class="relative w-full max-w-md">
+            <input
+              type="text"
+              placeholder="Your email address"
+              class="w-full rounded-md border bg-[#242B36] py-3 pl-5 pr-14 text-gray-300 placeholder-gray-400 focus:border-orange-500 focus:ring-1 focus:ring-orange-500 outline-none"
+            />
+            <button class="rounded-md absolute right-1 top-1 bg-white p-3 hover:bg-gray-200 transition-colors">
+              <img src="/images/send.png" alt="Send" class="w-5 h-5" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="flex flex-col sm:flex-row items-center justify-between py-6 mt-6 gap-4">
+        <!-- Logo -->
+        <div class="h-8 w-auto">
+          <img src="/images/xilancer_logo.png" class="h-full object-contain" alt="Xilancer Logo" />
+        </div>
+
+        <!-- Copyright -->
+        <p class="text-white font-poppins font-normal text-sm sm:text-base text-center">
+          © 2025 All rights reserved by Xgenious
+        </p>
+
+        <!-- Social Icons -->
+        <div class="flex gap-3">
+          <a href="#" class="h-8 w-8 flex items-center justify-center bg-white rounded-sm hover:bg-gray-200 transition">
+            <img src="/images/facebook.png" class="h-4 w-4" alt="Facebook" />
+          </a>
+          <a href="#" class="h-8 w-8 flex items-center justify-center bg-white rounded-sm hover:bg-gray-200 transition">
+            <img src="/images/dribbble.png" class="h-4 w-4" alt="Dribbble" />
+          </a>
+          <a href="#" class="h-8 w-8 flex items-center justify-center bg-white rounded-sm hover:bg-gray-200 transition">
+            <img src="/images/twitter.png" class="h-4 w-4" alt="Twitter" />
+          </a>
+          <a href="#" class="h-8 w-8 flex items-center justify-center bg-white rounded-sm hover:bg-gray-200 transition">
+            <img src="/images/linkedin.png" class="h-4 w-4" alt="LinkedIn" />
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
